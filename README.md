@@ -26,16 +26,16 @@ In elite League of Legends solo queue, teams constantly balance fighting for kil
 
 Starting from **199,925 raw Riot API match records** merged across three rank files (`Challenger`, `GrandMaster`, and `Master`, 51 columns), we identified and resolved four major data quality flaws—including cross-tier duplicates, non-ranked game modes, remakes, and logical anomalies—producing **125,927 clean ranked matches**.
 
-| Cleaning Stage | Records Affected | Remaining Matches | Details |
+| Cleaning Stage | Records Removed | Remaining Matches | Details |
 | :--- | :---: | :---: | :--- |
 | **Raw Merged Dataset** | — | **199,925** | Challenger (26,904), GrandMaster (65,896), Master (107,125); fixed schema typos (`gameDuraton`, `Wardkills`) |
-| **Deduplication** | -54,185 | 145,740 | Removed 27.1% overlapping `gameId`s across rank files (retained highest tier: Challenger > GrandMaster > Master) |
+| **Deduplication** | 54,185 | 145,740 | Removed 27.1% overlapping `gameId`s across rank files (retained highest tier: Challenger > GrandMaster > Master) |
 | **Missing Value Check** | 0 | 145,740 | Verified 0 columns with null values |
-| **Non-Ranked Filter** | -16,031 | 129,709 | Removed ARAM/Custom/Bot matches (0 wards placed or 0 jungle minions for both teams) |
-| **Remake Filter** | -1,644 | 128,065 | Removed remake games (`gameDuration < 300` seconds / 5 min) |
-| **Baron Logic Anomaly** | -1,218 | 126,847 | Removed impossible matches with Baron kills before 20 minutes (`gameDuration < 1200` seconds) |
-| **URF / Level Anomaly** | -919 | 125,928 | Removed matches with `avgLevel > 18` or `totalLevel <= 0` |
-| **Corrupted Match Logs** | -1 | **125,927** | Checked invalid gold/damage (`<= 0`), kill/death mismatches, win/loss sum, and first-objective conflicts |
+| **Remake Filter** | 1,644 | 144,096 | Removed remake games (`gameDuration < 300` seconds / 5 min) |
+| **Baron Logic Anomaly** | 1,218 | 142,878 | Removed impossible matches with Baron kills before 20 minutes (`gameDuration < 1200` seconds) |
+| **URF / Level Anomaly** | 919 | 141,959 | Removed matches with `avgLevel > 18` or `totalLevel <= 0` |
+| **Non-Ranked Filter** | 16,031 | 125,928 | Removed ARAM/Custom/Bot matches (0 wards placed or 0 jungle minions for both teams) |
+| **Corrupted Match Logs** | 1 | **125,927** | Checked invalid gold/damage (`<= 0`), kill/death mismatches, win/loss sum, and first-objective conflicts |
 
 ### Final Clean Dataset Breakdown
 - **Master:** 61,183 matches
