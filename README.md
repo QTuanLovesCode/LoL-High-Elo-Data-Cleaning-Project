@@ -111,10 +111,11 @@ We evaluated three classifiers (**Logistic Regression**, **Random Forest**, and 
 
 ---
 
-## Repository Structure
+### Repository Structure
 ```text
 ├── league-of-legends-dataset-cleaning-project.ipynb     # Full cleaning, EDA & ML notebook
-├── lol_high_elo_cleaned.csv                             # Cleaned dataset (125,927 matches)
+├── lol_high_elo_sample.csv                              # 200-row sample for instant preview on GitHub
+├── lol_high_elo_cleaned.csv                             # Full cleaned dataset (125,927 matches; click "View raw" to download)
 ├── Predicting_Victory_in_High_Elo_LoL (Tuan & Tri).pptx # Presentation slides
 └── Pictures for presentation/                           # Exported charts and visuals
 ```
