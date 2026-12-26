@@ -111,7 +111,7 @@ We evaluated three classifiers (**Logistic Regression**, **Random Forest**, and 
 
 ---
 
-### Repository Structure
+## Repository Structure
 ```text
 ├── league-of-legends-dataset-cleaning-project.ipynb     # Full cleaning, EDA & ML notebook
 ├── lol_high_elo_sample.csv                              # 200-row sample for instant preview on GitHub
@@ -123,7 +123,7 @@ We evaluated three classifiers (**Logistic Regression**, **Random Forest**, and 
 ## How to Run
 1. Open and run the notebook directly on [Kaggle](https://www.kaggle.com/code/quangtunnguynhu/league-of-legends-dataset-cleaning-project), or clone this repository locally:
    ```bash
-   git clone [https://github.com/QTuanLovesCode/LoL-High-Elo-Data-Cleaning-Project.git](https://github.com/QTuanLovesCode/LoL-High-Elo-Data-Cleaning-Project.git)
+git clone https://github.com/QTuanLovesCode/LoL-High-Elo-Data-Cleaning-Project.git[https://(https://github.com/QTuanLovesCode/LoL-High-Elo-Data-Cleaning-Project.git)
    cd LoL-High-Elo-Data-Cleaning-Project
    ```
 2. Install the required Python libraries:
