@@ -137,4 +137,4 @@ We evaluated three classifiers (**Logistic Regression**, **Random Forest**, and 
 ## Authors & Contributions
 **School of Computing – University of Eastern Finland (UEF)**
 - **Nguyen Huu Quang Tuan** ([@QTuanLovesCode](https://github.com/QTuanLovesCode)) — Data cleaning & exploratory analytics
-- **Dang Dinh Tri** — ML modeling & strategic evaluation
+- **Dang Dinh Tri** ([@dangdinhtri030508-oss](https://github.com/dangdinhtri030508-oss)) — ML modeling & strategic evaluation
